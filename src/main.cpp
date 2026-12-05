@@ -1792,6 +1792,12 @@ finally {
     }
 
     void startUpdateDownload(std::string const& latestVersion) {
+#ifdef GEODE_IS_IOS
+        // iOS can't replace its own package and relaunch, so open the release page instead
+        say("opening release page for v{}", latestVersion);
+        web::openLinkInBrowser(fmt::format("{}{}", RELEASE_URL_PREFIX, latestVersion));
+        return;
+#endif
         if (updateOverlay.isActive) {
             return;
         }
