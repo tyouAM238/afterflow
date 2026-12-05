@@ -1566,11 +1566,11 @@ finally {
     }
 
     constexpr char const* VERSION_URL =
-        "https://raw.githubusercontent.com/afterflow-gd/afterflow/refs/heads/main/version.txt";
+        "https://raw.githubusercontent.com/tyouAM238/afterflow/refs/heads/main/version.txt";
     constexpr char const* RELEASE_URL_PREFIX =
-        "https://github.com/afterflow-gd/afterflow/releases/tag/";
+        "https://github.com/tyouAM238/afterflow/releases/tag/";
     constexpr char const* UPDATE_ASSET_URL =
-        "https://github.com/afterflow-gd/afterflow/releases/latest/download/afterflow.prsevend.geode";
+        "https://github.com/tyouAM238/afterflow/releases/latest/download/afterflow.prsevend.geode";
 
     std::string cleanVersion(std::string versionText) {
         auto isWhitespace = [](char character) {
